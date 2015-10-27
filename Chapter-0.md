@@ -9,3 +9,4 @@
 ```
 
 2. 배열계산에서의 0부터 시작
+![](https://once-a-week-algorithm.slack.com/files/kcased/F0D8R9D9Q/chapter0.jpg)
