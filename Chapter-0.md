@@ -9,4 +9,5 @@
 ```
 
 2. 배열계산에서의 0부터 시작
-![](https://once-a-week-algorithm.slack.com/files/kcased/F0D8R9D9Q/chapter0.jpg)
+
+![chapter0](https://github.com/flowergom/OWA/blob/master/Exercise/Week1/kcased/chapter0.jpg)
