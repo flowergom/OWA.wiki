@@ -17,3 +17,7 @@
 0으로 시작하는 언어 : C++, C#, C, D, Java, python
 
 1으로 시작하는 언어 : Algol, Fortran, Pascal
+
+
+#### 0으로 시작할때 장점(Dijkstra)
+http://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD831.html
