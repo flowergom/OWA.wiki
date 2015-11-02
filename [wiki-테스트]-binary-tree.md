@@ -18,3 +18,4 @@ preorder(node)
 	end
 end
 ```
+![binary Tree ](https://github.com/flowergom/OWA/blob/master/Exercise/Week1/kcased/chapter0.jpg)
