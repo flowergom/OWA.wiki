@@ -13,7 +13,7 @@
 ![chapter0](https://github.com/flowergom/OWA/blob/master/Exercise/Week1/kcased/chapter0.jpg)
 
 
-#### 참고(by swookpark)
+###### 참고(by swookpark)
 0으로 시작하는 언어 : C++, C#, C, D, Java, python
 
 1으로 시작하는 언어 : Algol, Fortran, Pascal
